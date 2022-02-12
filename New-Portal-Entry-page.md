@@ -1,4 +1,3 @@
-# Portal Entry Page
 The portal entry page is the main page for our Chinese and English websites.
 
 ## Page details
