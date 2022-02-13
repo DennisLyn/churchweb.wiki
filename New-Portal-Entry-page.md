@@ -14,8 +14,6 @@ Step 2: edit and test the UI results on your local. Once it's completed, create 
 
 Step 3: let me know when the code is ready to be pushed to the production once it's tested in the staging site. I will push it to the production site. 
 
-
 ## UI result
+<img width="1324" alt="Entry Page" src="https://user-images.githubusercontent.com/99282632/153735520-9b79d486-0086-48b0-bdc1-4909eeb5edc3.png">
 
-![entryPage](https://user-images.githubusercontent.com/99282632/153729936-aecfd0ea-f112-453c-9997-5730e0c49535.jpg)
-.
