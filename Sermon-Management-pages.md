@@ -1,4 +1,3 @@
-# Sermon Management pages
 Sermon Management pages are for administrators to create, update, and delete sermon information and videos. 
 
 ## Page details
